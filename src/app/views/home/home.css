@@ -1,0 +1,46 @@
+#banner-home{
+    height: 350px;
+    margin: 0px auto;
+    background-color: #0660ac;
+    background-image: linear-gradient(135deg, #000000 0%, rgb(15 80 136), 100%);
+}
+
+#banner-home img{
+    width: 100%;
+    opacity: 0.2;
+    height: 350px;
+}
+
+#banner-home h1{
+    font-size: 20px;
+    width: 40%;
+    font-weight: 500;
+    position: absolute;
+    top: 270px;
+    right: 32%;
+    text-align: center;
+    color: #fff;
+}
+
+#banner-home p{
+    font-size: 14px;
+    margin-bottom: 40px;
+    width: 80%;
+    position: absolute;
+    top: 300px;
+    text-align: center;
+    right: 12%;
+    color: #fff;
+}
+
+#banner-home .btn {
+    position: absolute;
+    top: 210px;
+    box-shadow: none;
+    border: none;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: #a6ccec;
+    right: 50%;
+}
