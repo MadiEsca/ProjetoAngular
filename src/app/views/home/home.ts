@@ -1,9 +1,8 @@
 import { Component, OnInit } from '@angular/core';
-import { Header } from "../header/header";
 
 @Component({
   selector: 'app-home',
-  imports: [Header],
+  imports: [],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
@@ -20,5 +19,18 @@ export class Home implements OnInit{
     //Atribuindo valores para as variáveis
     this.titulo = "Raquelly"
     this.texto = "Luiza Bileu Soares"
+  }
+
+  //Criando outros métodos
+  varClicado(): void{
+    let nome_desejavel = "raquelly"
+
+    let nome = prompt("Qual o seu nome");
+
+    if (nome?.toLowerCase() == nome_desejavel) {
+      alert("É você mesmo")
+    } else{
+      alert("Sai desconhecido")
+    }
   }
 }

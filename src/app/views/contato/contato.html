@@ -1,0 +1,25 @@
+<form #form="ngForm" (ngSubmit)="aoEnviar(form)" id="formulario">
+    <div>
+        <label for="nome">Nome:</label>
+        <input ngModel type="text" name="nome" id="nome">
+    </div>
+    <div>
+        <label for="email">Email:</label>
+        <input ngModel type="email" name="email" id="email">
+    </div>
+    <div>
+        <label for="senha">Senha:</label>
+        <input ngModel type="password" name="senha" id="senha">
+    </div>
+    <div>
+        <button type="submit" class="btn">Enviar</button>
+    </div>
+</form>
+
+<div>
+    @if (form.value.senha == 123) {
+        <p>Você está logado</p>
+    } @else {
+        <p>Faça seu login</p>
+    }
+</div>

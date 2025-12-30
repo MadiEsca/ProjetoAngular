@@ -1,1 +1,41 @@
-<h1>Olha que massa, parece bem simples né? E é</h1>
+<!-- Interpolação -->
+<h1>{{ titulo }}</h1>
+
+<!-- Utilizando o propertie binding | Bastante utilizado em formulários-->
+
+<h2 [innerHTML]="`asd`"></h2>
+
+<h2 [innerHTML]="subtitulo"></h2>
+
+<!-- Exemplo em formulários
+<button [disable]="true"> "chumbando" o estado do botão</button>
+<button [disable]="verificarHabilitado()">Usando uma função para verificar</button>
+-->
+
+<!-- two-way data binding
+Ao mesmo tempo em que é possível receber um valor de uma variável
+(one-way data binding) é possível enviar esse valor para outro local
+(two-way data binding)
+-->
+<!-- <input [value]="valorInput" type="text"> | Apenas recebe um valor, não retorna-->
+<input [(ngModel)]="valorInput" type="text"> <!-- Recebe e retornar um valor -->
+<button (click)="mostrarValor()" name="showValueButton">Mostrar valor</button> <!-- Event Binding -->
+
+
+<!-- Class Binding | Definindo estilos por meio do Typescript-->
+<!-- Binding de classes é a forma como podemos definir, dinamicamente, o estilo
+dos nossos elementos dentre da nossa aplicação
+
+Ver a documentação:
+Binding classes - Templates
+-->
+<div id="container">
+    <div [class.verde]="varAlterarCorFundo" class="caixa">
+        <p [style.color]="corTexto">RKL</p> <!-- Style Binding -->
+    </div>
+    <button (click)="alterarCor()">Alterar cor</button> <!-- Event Binding -->
+</div>
+
+<!-- Style Binding -->
+<!-- É o binding das propriedades do css, dentro de nossos elementos html
+-->
